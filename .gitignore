@@ -1,0 +1,41 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Thesis working drafts — kept on disk; only the canonical latest is force-added
+Thesis_SUBMISSION_v*.docx
+render_v*/
+thesis_figures_generated/
+share/
+
+# Generated pipeline artefacts (regenerable from CLI)
+data/raw/
+data/integrated/
+data/results/preset_runs_*.csv
+data/results/preset_runs_*.summary.md
+data/figures/*.png
+data/figures/*.pptx
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/integrated/.gitkeep
+!data/results/.gitkeep
+!data/figures/.gitkeep
