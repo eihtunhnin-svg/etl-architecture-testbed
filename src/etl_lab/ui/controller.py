@@ -211,7 +211,7 @@ def main() -> None:
 
         st.header("3 · Run")
         run = st.button("Run end-to-end", type="primary", width="stretch")
-        st.caption("Executes against PostgreSQL on :5433.")
+        st.caption("Executes the full pipeline against the configured PostgreSQL database.")
 
     phase = PHASES[preset.phase]
     st.subheader(f"Phase {preset.phase} · {phase.research_question} — {phase.question}")
