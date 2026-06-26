@@ -39,3 +39,7 @@ data/figures/*.pptx
 !data/integrated/.gitkeep
 !data/results/.gitkeep
 !data/figures/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+Untitled.ipynb
