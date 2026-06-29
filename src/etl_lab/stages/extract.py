@@ -212,7 +212,7 @@ def generate(batch_id: int, *, seed: int = DEFAULT_SEED, out_dir: Path | None = 
                     qty = -rng.randint(1, 10)
                 elif defect == 4:  # inactive-entity reference (Consistency)
                     cust = rng.choice(inactive_custs)
-                elif defect == 5:  # cross-field rule: delivery before order (Accuracy)
+                elif defect == 5:  # cross-field rule: delivery before order (Timeliness)
                     # Guarantee delivery < order even when the order falls on
                     # the 1st (otherwise max(1, day-5) == day and the defect
                     # silently becomes a valid row, breaking rejected==injected).
